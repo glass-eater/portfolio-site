@@ -18,6 +18,7 @@ body{
     /* background-color:beige; */
     background-image: url(fur.jpeg);
     background-size: 100%;
+    background-attachment:fixed;
     padding:0;
     margin:0;
     /* font-family: "panel-sans-mono", sans-serif;
@@ -151,31 +152,31 @@ width:80%;
 }
 
 .lost{
-    position:absolute;
+    position:fixed;
     bottom:10px;
     right:10px;
 }
 
 .homeLink{
-    position:absolute;
+    position:fixed;
     right:10px;
     bottom:210px;
 }
 
 .aboutLink{
-    position:absolute;
+    position:fixed;
     right:10px;
     bottom:160px;
 }
 
 .cvLink{
-    position:absolute;
+    position:fixed;
     right:10px;
     bottom:110px;
 }
 
 .objectsLink{
-    position:absolute;
+    position:fixed;
     right:10px;
     bottom:60px;
 }
@@ -315,6 +316,17 @@ padding-right:5px;
     flex-direction:column;
     height:100%;
     width:50%;
+    /* padding-top:50px; */
+    justify-content:center;
+}
+
+/* CV PAGE */
+.cvPage{
+    display:flex;
+    flex-direction:column;
+    height:100%;
+    width:50%;
+    justify-content:center;
 }
 
 .mainImage{
@@ -329,6 +341,9 @@ padding-right:5px;
     display:block;
     width:auto;
     max-width:100%;
+    max-height:60vh;
+}
+.mainImage video{
     max-height:60vh;
 }
 
@@ -370,7 +385,7 @@ padding-right:5px;
 .info{
     display:flex;
     /* width:100%; */
-gap:30%;
+gap:25%;
 padding-left:100px;
 padding-right:100px;
 /* background:pink; */
@@ -379,4 +394,14 @@ padding-right:100px;
 .artInfo{
     display:flex;
     flex-direction:column;
+}
+
+.objectsPageRow{
+    display:flex;
+    height:20%;
+    gap:20px;
+    /* overflow-x: auto; */
+    flex-direction: row-reverse;
+    /* width:fit-content; */
+    justify-content:flex-start;
 }

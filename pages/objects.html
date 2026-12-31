@@ -2,20 +2,253 @@
 <html>
     <head>
         <title>
-        Objects and Experiences
+        objects & more
         </title>
         <link rel="stylesheet" href="../assets/main.css">
         <link rel="stylesheet" href="https://use.typekit.net/bfz3qkm.css">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta charset="UTF-8">
         <link rel="icon" type="image/png" href="">
+        <style>
+            body{
+                height:100vh;
+                width:100vw;
+            }
+            .pageContainer{
+                overflow-x:auto;
+                flex-direction: column-reverse;
+                /* flex-direction:column; */
+                align-items:flex-end;
+                padding:100px 50px 100px 50px;
+                width:100%;
+                gap:20px;
+            }
+            
+            
+        </style>
     </head>
     <body>
+        <div class="pageContainer">
+            <div class="objectsPageRow">
+                <img src="../assets/arts/teaWater/small-1.jpg" title="聖水 (Holy Water)" class="object teaWater">
+                <img src="../assets/arts/boobshirt/venus.jpg" title="VCUarts AFO t-shirt" class="object afo">
+            </div>
+            <div class="objectsPageRow">
+                <img src="../assets/arts/fyi/Screenshot (8).png" title="truthdevelopment.fyi" class="object fyi">
+                <img src="../assets/arts/FINAL/Artboard 1.jpg" title="Skinned BODIES" class="object bodies">
+            </div>
+            <div class="objectsPageRow"> 
+                <img src="../assets/arts/for real Large/core3final-18.jpg" class="object altarRoom" title="Altar Room">
+                <img src="../assets/arts/gaf/IMG_8840.jpg" title="i gaf (i love you)" class="object gaf">
+            </div>
+            <div class="objectsPageRow"> 
+                <img src="../assets/arts/cheesebookedit/publication-6.jpg" title="Letter From The Homeland" class="object homeland">
+            </div>
+        </div>
+        
+
+        <!-- DIsPLAY BOX -->
+<div class="grayOut" style="display:none"></div>
+        <!-- display BOX -->
+         <div class="display" style="display:none">
+<!-- ALTAR ROOM -->
+            <div class="displayAltarRoom displayContent" style="display:none;">
+                <div class="mainImage">
+                    <img id="mainAR" src="../assets/arts/for real Large/core3final-18.jpg">
+                </div>
+                <div class="thumbs aR">
+                    <img src="../assets/arts/for real Large/core3final-18.jpg" class="active">
+                    <img src="../assets/arts/for real Large/core3final-15.jpg">
+                    <img src="../assets/arts/for real Large/core3final-12.jpg">
+                    <!-- <img src="assets/arts/for real Large/core3final-2.jpg"> -->
+                    <img src="../assets/arts/for real Large/core3final-31.jpg">
+                    <img src="../assets/arts/for real Large/core3final-28.jpg">
+                </div>
+                <!-- ADD VIDEO POPUPS -->
+                <div class="info">
+                    <div class="artInfo">
+                        <div class="mildred">Altar Room</div>
+                        2026<br>
+                        interactive installation
+                    </div>
+                    <div class="context">
+                    viewers dadadada
+                    </div>
+                </div>
+            </div>
+
+<!-- BODIES -->
+             <div class="displayBodies displayContent" style="display:none;">
+                <div class="mainImage">
+                    <img id="mainBodies" src="../assets/arts/FINAL/Artboard 1.jpg">
+                </div>
+                <div class="thumbs tB">
+                    <img src="../assets/arts/FINAL/Artboard 1.jpg">
+                    <!-- <img src="assets/arts/FINAL/Artboard 2.jpg"> -->
+                    <img src="../assets/arts/FINAL/Artboard 3.jpg">
+                    <img src="../assets/arts/FINAL/Artboard 4.jpg">
+                    <img src="../assets/arts/FINAL/Artboard 5.jpg">
+                    <img src="../assets/arts/FINAL/Artboard 6.jpg">
+                    <!-- <img src="assets/arts/FINAL/Artboard 7.jpg"> -->
+                    <img src="../assets/arts/FINAL/Artboard 8.jpg">
+                    <img src="../assets/arts/FINAL/Artboard 9.jpg">
+                    <img src="../assets/arts/FINAL/Artboard 10.jpg">
+                    <!-- <img src="assets/arts/FINAL/Artboard 11.jpg"> -->
+                </div>
+                <!-- ADD orange book popup -->
+                <div class="info">
+                    <div class="artInfo">
+                        <div class="mildred">Skinned BODIES</div>
+                        2025<br>
+                        risograph zine<br>
+                        8 pages
+                    </div>
+                    <div class="context">
+                        blah blah blah
+                    </div>
+                </div>
+             </div>
+
+<!-- TEA WATER -->
+                <div class="displayTW displayContent" style="display:none;">
+                <div class="mainImage">
+                    <img id="mainTW" src="../assets/arts/teaWater/small-1.jpg">
+                </div>
+                <div class="thumbs tTW">
+                    <img src="../assets/arts/teaWater/small-1.jpg">
+                    <img src="../assets/arts/teaWater/small-5.jpg">
+                    <img src="../assets/arts/teaWater/small-6.jpg">
+                    <img src="../assets/arts/teaWater/small-7.jpg">
+                    <img src="../assets/arts/teaWater/small-8.jpg">
+                    <img src="../assets/arts/teaWater/small-2.jpg">
+                    <img src="../assets/arts/teaWater/small-11.jpg">
+                    <img src="../assets/arts/teaWater/small-12.jpg">
+                    <img src="../assets/arts/teaWater/small-4.jpg">
+                </div>
+                <div class="info">
+                    <div class="artInfo">
+                        <div class="mildred">聖水 (Holy Water)</div>
+                        2026<br>
+                        risograph tea packaging<br>
+                        3"x3"x3" each, 6"x3"x3" together
+                    </div>
+                    <div class="context">
+                        blah blah blah
+                    </div>
+                </div>
+             </div>
+<!-- FYI -->
+            <div class="displayFYI displayContent" style="display:none;">
+                <div class="mainImage">
+                    <video autoplay controls><source src="../assets/arts/fyi/fyi.mp4"></source></video>
+                    <!-- <img id="mainFYI" src="assets/arts/Screenshot (8).png"> -->
+                </div>
+                <!-- <div class="thumbs tFYI">
+                    <img src="assets/arts/Screenshot (8).png">
+                </div> -->
+                <a href="https://truthdevelopment.fyi">here!</a>
+                <div class="info">
+                    <div class="artInfo">
+                        <div class="mildred">truthdevelopment.fyi</div>
+                        2026<br>
+                        website
+                        
+                    </div>
+                    <div class="context">
+                        blah blah blah
+                    </div>
+                </div>
+             </div>
+<!-- Homeland -->
+<div class="displayHomeland displayContent" style="display:none;">
+                <div class="mainImage">
+                    <img id="mainHomeland" src="../assets/arts/cheesebookedit/publication-6.jpg">
+                </div>
+                <div class="thumbs tHomeland">
+                    <img src="../assets/arts/cheesebookedit/publication-6.jpg">
+                    <img src="../assets/arts/cheesebookedit/publication-7.jpg">
+                    <img src="../assets/arts/cheesebookedit/publication-8.jpg">
+                    <img src="../assets/arts/cheesebookedit/publication-1.jpg">
+                    <img src="../assets/arts/cheesebookedit/publication-4.jpg">
+                    <img src="../assets/arts/cheesebookedit/publication-14.jpg">
+                    <img src="../assets/arts/cheesebookedit/publication-9.jpg">
+                    <img src="../assets/arts/cheesebookedit/publication-12.jpg">
+                    <img src="../assets/arts/cheesebookedit/publication-13.jpg">
+                    <img src="../assets/arts/cheesebookedit/publicationgif.gif">
+
+                </div>
+                <div class="info">
+                    <div class="artInfo">
+                        <div class="mildred">
+                            Letter from the Homeland
+                        </div>
+                        2026<br>
+                        laser printed book with risograph cover<br>
+                        34 pages?
+                    </div>
+                    <div class="context">
+                        blah blah blah 2 books in one woah
+                    </div>
+                </div>
+             </div>
+
+            
+
+<!-- GAF -->
+
+<div class="displayGAF displayContent" style="display:none;">
+                <div class="mainImage">
+                    <img id="mainGAF" src="../assets/arts/gaf/IMG_8840.jpg">
+                </div>
+                <div class="thumbs tGAF">
+                    <img src="../assets/arts/gaf/IMG_8840.jpg">
+                    <img src="../assets/arts/gaf/IMG_8856.jpg">
+                    <img src="../assets/arts/gaf/IMG_8857.jpg">
+                    <img src="../assets/arts/gaf/IMG_8854.jpg">
+                    <img src="../assets/arts/gaf/IMG_8795.jpg">
+                </div>
+                <div class="info">
+                    <div class="artInfo">
+                        <div class="mildred">i gaf (i love you)</div>
+                        2026<br>
+                        brass and copper brooch<br>
+                        2"x3"x1"
+                    </div>
+                    <div class="context">
+                        blah blah blah
+                    </div>
+                </div>
+             </div>
+
+<!-- boobs -->
+
+<div class="displayBoobs displayContent" style="display:none;">
+                <div class="mainImage">
+                    <img id="mainBoobs" src="../assets/arts/boobshirt/shouldBePrintedOverBoobs-shirt copy.jpg">
+                </div>
+                <div class="thumbs tBoobs">
+                    <img src="../assets/arts/boobshirt/shouldBePrintedOverBoobs-shirt copy.jpg">
+                    <img src="../assets/arts/boobshirt/shirt.png">
+                </div>
+                <div class="info">
+                    <div class="artInfo">
+                        <div class="mildred">VCUarts AFO T-shirt</div>
+                        2025<br>
+
+                    </div>
+                    <div class="context">
+                        blah blah blah
+                    </div>
+                </div>
+            
+
+            </div>
+        </div>
 
         <button class="homeLink" style="display:none;"><a href="../index.html">home</a></button>
         <button class="aboutLink" style="display:none;"><a href="about.html">about</a></button>
         <button class="cvLink" style="display:none;"><a href="cv.html">CV</a></button>
-        <button class="objectsLink" style="display:none;"><a href="objects.html">objects</a></button>
+        <button class="objectsLink" style="display:none;"><a href="objects.html">objects and more</a></button>
 
         <button class="lost">lost?</button>
 
