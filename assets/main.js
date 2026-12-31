@@ -225,3 +225,54 @@ thumbsBoobs.forEach(function(thumb){
     thumb.classList.add('active');
     });
 });
+
+// behind the scenes randomizer, borrowed from Luiza
+let entryItemOne = document.querySelector(".entry-one");
+
+const getContent = function () {
+  fetch(
+    "https://api.are.na/v2/channels/tina-website-process-pics/contents?per=100"
+  )
+    .then((response) => response.json())
+    .then((data) => {
+      const contents = data.contents;
+
+      console.log(contents.length);
+
+      const finalContents = [];
+      const contentIds = [];
+
+      for (let i = 0; i < contents.length; i++) {
+        const rand = Math.floor(Math.random() * contents.length);
+        if (!contentIds.includes(contents[rand].id)) {
+          finalContents.push(contents[rand]);
+          contentIds.push(contents[rand].id);
+        }
+        if (finalContents.length === 3) break;
+      }
+
+      const imgOne = document.createElement("img");
+      const captionOne = document.createElement("div");
+      imgOne.src = finalContents[0].image.display.url;
+      captionOne.innerHTML = finalContents[0].description_html;
+      entryItemOne.appendChild(imgOne);
+      entryItemOne.appendChild(captionOne);
+
+      console.log(finalContents[0].description_html);
+
+    });
+};
+
+getContent();
+
+
+
+// click bts, reload
+
+$("#reload").click(
+    function(event){
+        entryItemOne.innerHTML="";
+        getContent();
+    }
+
+)

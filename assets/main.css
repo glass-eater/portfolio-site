@@ -228,6 +228,26 @@ button:hover{
 a{
     color:inherit;
     text-decoration:none;
+    font-style:italic;
+}
+
+a:hover{
+    color:hotpink;
+    font-style:normal;
+}
+
+a:active{
+    color:aquamarine;
+}
+
+body::selection{
+    color:aquamarine;
+    background:rgb(84, 38, 0);
+}
+
+button a{
+    color:inherit;
+    text-decoration:none;
 }
 
 .display{
@@ -345,6 +365,12 @@ padding-right:5px;
 }
 .mainImage video{
     max-height:60vh;
+}
+
+.mainImage iframe{
+    max-height:60vh;
+    /* height:60vh; */
+    padding:none;
 }
 
 .mainAR{
