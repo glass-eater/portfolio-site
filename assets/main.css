@@ -189,9 +189,11 @@ width:80%;
 
 .portraitBox{
     display:flex;
-    width:100%;
+    width:40%;
     height:100%;
-    gap:10px
+    gap:10px;
+    align-items:center;
+    justify-content: center;
 }
 
 .workAs{
@@ -431,3 +433,26 @@ padding-right:100px;
     /* width:fit-content; */
     justify-content:flex-start;
 }
+
+.hiddenPortrait{
+    display: flex;
+    border-radius:100%;
+    width:inherit;
+    position:absolute;
+    font-size:50px;
+    align-items:center;
+    justify-content:center;
+    color:rgba(183, 238, 255, 0.55);
+    animation:blur ease-in-out alternate-reverse infinite 5s;
+    pointer-events: none;
+}
+
+@keyframes blur{
+    0%{
+        filter:blur(.5px);
+    }100%{
+        filter:blur(10px);
+        color:rgba(0, 0, 0, 0);
+    }
+}
+
